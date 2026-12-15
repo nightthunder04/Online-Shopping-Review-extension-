@@ -1,0 +1,444 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 13 0 R 16 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R ]
+/Contents 8 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 9 0 R
+/F1-0 10 0 R
+/F2 11 0 R
+/F3 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057nightthunder04\057Online\055Shopping\055Review\055extension\055)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 103.4381 503.9986 159.0398 514.4386 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057nightthunder04\057Online\055Shopping\055Review\055extension\055\057releases\057tag\057v1\0560\0560)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 202.8878 503.9986 248.354 514.4386 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057nightthunder04\057Online\055Shopping\055Review\055extension\055\057releases\057download\057v1\0560\0560\057Smart\055Shopping\055Safety\055Checker\0551\0560\0560\056zip)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 298.9706 503.9986 348.7781 514.4386 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/Length 4584
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.862745 .890196 .921569 RG
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 7.5 Tf 9 TL ET
+.345098 .4 .470588 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Smart Shopping Safety Checker | Evidence pack | 2026-12-15) Tj T* ET
+BT 1 0 0 1 540.082 28.34646 Tm (1) Tj T* ET
+Q
+q
+1 0 0 1 51.02362 628.5118 cm
+q
+.078431 .133333 .227451 rg
+n 0 162.0236 493.2283 -162.0236 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 31.1811 129.8465 cm
+q
+.345098 .4 .470588 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.6 Tf 9.5 TL (CODEX PROJECT EVIDENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 31.1811 124.1772 cm
+Q
+q
+1 0 0 1 31.1811 66.17717 cm
+q
+BT 1 0 0 1 0 34 Tm 122.7571 0 Td 29 TL /F2 24 Tf 1 1 1 rg (Smart Shopping) Tj  T* 5.975971 0 Td (Safety Checker) Tj T* -128.7331 0 Td ET
+Q
+Q
+q
+1 0 0 1 31.1811 42.17717 cm
+q
+.12549 .164706 .219608 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Project lifecycle, verification, privacy, and runnable release) Tj T* ET
+Q
+Q
+q
+1 0 0 1 31.1811 22.67717 cm
+q
+.345098 .4 .470588 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.6 Tf 9.5 TL (Prepared 15 December 2026 | Review copy) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 614.3386 cm
+Q
+q
+1 0 0 1 57.02362 595.3386 cm
+q
+.078431 .133333 .227451 rg
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL (At a glance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.02362 539.4386 cm
+q
+.141176 .352941 .65098 rg
+n 0 48.9 493.2283 -19.5 re f*
+1 1 1 rg
+n 0 29.4 493.2283 -29.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 34.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.8 Tm /F2 7.7 Tf 9.5 TL (PROJECT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 170.4094 34.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.8 Tm /F2 7.7 Tf 9.5 TL (RELEASE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 334.8189 34.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.8 Tm /F2 7.7 Tf 9.5 TL (VERIFICATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.12549 .164706 .219608 rg
+BT 1 0 0 1 0 11.7 Tm /F1 7.7 Tf 9.7 TL (Manifest V3 Chrome extension plus optional) Tj T* (local Express API.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 170.4094 5 cm
+q
+.12549 .164706 .219608 rg
+BT 1 0 0 1 0 11.7 Tm /F1 7.7 Tf 9.7 TL (v1.0.0 ZIP. Runs locally; no hosted public) Tj T* (service.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 334.8189 5 cm
+q
+.12549 .164706 .219608 rg
+BT 1 0 0 1 0 11.7 Tm /F1 7.7 Tf 9.7 TL (8 backend tests passed; extension and) Tj T* (backend build passed.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.862745 .890196 .921569 RG
+.5 w
+n 0 48.9 m 493.2283 48.9 l S
+n 0 0 m 493.2283 0 l S
+n 0 0 m 0 48.9 l S
+n 493.2283 0 m 493.2283 48.9 l S
+.4 w
+n 0 29.4 m 493.2283 29.4 l S
+n 164.4094 0 m 164.4094 48.9 l S
+n 328.8189 0 m 328.8189 48.9 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 520.4386 cm
+q
+.141176 .352941 .65098 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (Review links) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 502.4386 cm
+q
+.141176 .352941 .65098 RG
+n 46.4145 2.2125 m 102.0162 2.2125 l S
+n 145.8642 2.2125 m 191.3304 2.2125 l S
+n 241.947 2.2125 m 291.7545 2.2125 l S
+BT 1 0 0 1 0 3.3 Tm 12 TL /F1 8.7 Tf .12549 .164706 .219608 rg (Repository: ) Tj .141176 .352941 .65098 rg (GitHub source) Tj .12549 .164706 .219608 rg ( | Release: ) Tj .141176 .352941 .65098 rg (v1.0.0 page) Tj .12549 .164706 .219608 rg ( | Download: ) Tj .141176 .352941 .65098 rg (runnable ZIP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 483.4386 cm
+q
+.141176 .352941 .65098 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (Assessment boundary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 441.4386 cm
+q
+BT 1 0 0 1 0 27.3 Tm -0.020975 Tw 12 TL /F2 8.7 Tf .12549 .164706 .219608 rg (Tazzo:) Tj /F1 8.7 Tf ( Caution based on a small dated sample of unverified public complaints; no numeric score and no fraud determination.) Tj T* 0 Tw /F2 8.7 Tf (Unsupported domains:) Tj /F1 8.7 Tf ( Insufficient Information. The project does not scrape social networks or perform live arbitrary-site) Tj T* (review checks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 422.4386 cm
+q
+.141176 .352941 .65098 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (Release integrity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 380.4386 cm
+q
+BT 1 0 0 1 0 27.3 Tm 12 TL /F1 8.7 Tf .12549 .164706 .219608 rg (Source commit 9142fa0. Asset SHA-256:) Tj T* /F3 8.7 Tf (53a3428c8a8ffed46432d1cfed683cd7e3fab18a8d299ed153343d8805b6e353) Tj /F1 8.7 Tf (. Archive contains project source, built) Tj T* (extension, quick-start guide, and docs; no API keys or database credentials.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.078431 0.133333 0.227451 rg
+n
+70 645.8898 460 52 re
+f*
+0.866667 0.905882 0.960784 rg
+BT
+/F1-0 8.7 Tf
+10.44 TL
+ET
+BT
+1 0 0 1 82 671.8898 Tm
+(Project lifecycle\054 verification\054 privacy\054 and runnable release) Tj
+T*
+ET
+BT
+/F1-0 7.6 Tf
+9.12 TL
+ET
+BT
+1 0 0 1 82 651.8898 Tm
+(Prepared 15 December 2026 \174 Review copy) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 15 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1777
+>>
+stream
+Gatm;>Beg[%"?O+^gkq/e"Wr0qNN=EQF6$MCNg;9UF"&p,>kHhfl>>er'9OV3NF10FaOfl,X_VSJI__a$U</=NA?#CEu;Zg5])l95TSk"r&ma:(LJgdi7Yj)!XV2OL)uH'VQL`PVn3<C/gZfHnSE/\io4h])7Y\oCj3+J_X+![h^>R-&@SL#M;qcJ!2to;^?#P"PY3T$>P%^_m/U]\a+JXAQa;X9(!K^(;$a^c),#4^Kprg<*dJ(l_K7A=/gCi0M]VEA[VTkMm1FJjKD?=N^XB]K=r`H&_)!D25kZG^cjT`Q8\RuW4)l:Z:W$`=JMWubkX>FNYr-:gR6MH\o\ni>2Gh^bD4nCd0+o=CUQbk!D;WgVVn[l&Fj]!8Id0bpj7Q)N4*8gZcQJ/2-,*tq*l/d%-YQO7JIr@],"`?e.m-m_=udLG`8?pQ><*>-?JqMeTr0+:^U:gOs/("u^&@OCT1fH0G)04LgA05GiV26bdguZGg!;'c6UFT<@%n20.=f9&aBI_<Rm8]"BUQrGq\8D"hSV]/^1K"1[q[S/-jdHbo2/EKRSGjOZ.]'ODL+":d&t0./GiL*9`MiASUS(/X9@qbm4MX\f*O094Nr/2=rWmHHCk'P[uDlK;rnruT4Q5><A>A`i6ds7hP@4eM;U+mGV)m$DF&CZ<!r;Ce`SQ`-nk?1'_NXbdAZ+p%Rhht/D=FHU<GP'Be%PQV60fHJ@i:7(^k,q2mCM/8rb(Yg6b1hnE1s+nc\U1VXIikJk$R8VZBYhdKhI@&Mo(K_0`2l<$I[hl\BgpA[E'bMV"[/Z2kIOGqEN,DB%*R4CT`\Q?&i^IXeIgaYPP"FVMWJ9t[eloVNDg.Ih'*aBUs(OQmNB!+K!)`^b]e>&f@drbp)rIEOoJ<a\<r"s!VA#S#8mX"+;f52Qn11DNfCT$/^9:DH3G"kC'>\/+7)'9o%tQR-")>j7_D8bE.p(@p3_^n%7#Qa+MZgiGb3Mp+0U3s=RD(>(Ze`6l)RNJ(1l-D4qm>/EU5ICfhX?LFQ>JD\(7i)V+[=c#b2crYgqUOlJ\0Dj82Ckr'L*32BA90=dn<C]=JdJL7Xr5hd\b:%]IQGt_Sr/MR1TP;Q89ZNu]>-<.gX&faK`k+39CgiU09!Sjs5k,1JCD=*,,T)UnM*\,?JKpYenLYnaSKoBlM"=/.NMB@u".c)gI5ApJF`cqr%W$(TW7H7j1:h*sq711ki7%>pp93]q@(lRoT90P577nSE,hccgP%F8F_@g$Q%@^BKThN@O$m+0fRY+tSFg_q%bKubRh*\;FLlBLB;A3BnQ=dW?eK=J$phs2le/CDb@_k;'&'(@<1#=p$fQCK](oE)Cr>pmgkkgIZbron6nhE`-NQsNU\5%0(@Ch.Y.`6k#b<3s`"^*I#R>)/Lf_!,>VklWJpWKfr&Li#^QpS)a(YgS*q+r!Q#@#d9ZF)&@&Gkg'Qqs3f3&?Y1(:o_&bVIuG#$Y\9)/bmsIbRO@_ela,D4;\ZY\TiB9f$Gk2U-<PBuZ(IVKqU;L<mL=HY3Dp%201Bs0..:j7=_*Rpo[QE68m*+'lJ<DoYt\)<pC]Bp/(T5=*3p[LfF:"BRaU+)[?e``W,XS5sH21?kMrBVN2.SZohNIHEL$3*V<<"3$_u)Bq!PG`3ulj_LsgAL8[GP>Ro_a9Lq;.K&5'cLWD)e]hlHpHHI:03$ED.^#7@_]`f]@QS?Nql58_@nmc()Abq37^-Z3>LG5ar4b\9lss"_c+#>Qk4",/OK-uslN11md]>[Z::U'0)7j:e~>
+endstream
+endobj
+15 0 obj
+<<
+/F1 9 0 R
+/F2 11 0 R
+/F3 12 0 R
+>>
+endobj
+16 0 obj
+<<
+/Annots [ 17 0 R 18 0 R ]
+/Contents 19 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 15 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057ca\056trustpilot\056com\057review\057tazzo\056in)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 57.02362 631.0954 145.0154 641.5354 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057legalconnect\056help\057forum\057company\057tazzo)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 371.7722 631.0954 452.5256 641.5354 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 3044
+>>
+stream
+Gatm=>BAQ=%Xua-^fu4J'#V=PqoM\T=05[gQJ@6jB?mTsQ,T+q1:p1@lC8rGJ0dW][VffD9Oa2j!a+dohui1nNIMu?s""EM0S/tj*,o/Mbe`g$+!rpc20nrhSJ?kH^^n5<@bZ`,Y[Z2j_AM^Eh['Q.bBCSG"lH]hHl>?^JaZf\d(,FXpg#+o?j3>KDPUL.+4tQ9W6Xr=Fq@(b+).k+R+KK),?u2a+\Zo9)s9n0(b^cP9Z868fpq@S$l=<b`$P<lY+F*qM]%;5c(=FY[GA(U\:#b"%ns^QjCcose`,>L*PGA1Fk2"25I?=RNCebR@g-2sU]8D0p)roh#;!oj5@D%_2<WM=D"(!jqbJh(TlIJ[`RtL1@*`O1H_?6gcFE-?'+'mYI:fhIL*[eIXP=JD@Fl:8GFS[TPo$s8O#D^3b@ldKfC1^`p<^OpK>&#ZM+A-JT2@$8D&*R)]Y@e8`csoE1+NjO.)ZS7+X$r;d_>\1MgfJ&S+6g=j;WYSjkFBc[G)*8D<!"Q"lsFi+[d@iBm/:ShXIp_74W9ecjTssi=GlM]Gt;GoP,(CY3cbT+-:u%21E''m*sr'!m?QDmft[S5@!&p]Y>HBlr4Taki(h:,2Btp&Y(#!)$7^p^pIGR)kK[(bZQG8(hK07o1rekiipT-+-6GK<&tNRfW')8.\.?L#?gQuZU2n%W:#3b5g9Xm^Nk7Lb<kKZ@:r3:;Cr5m_C&!qPHk[j_C:JagluAHM.\HiH--ds/2&f.!W6/i9!2PSM]?@%f$$$#KsA2.bSAn"4qb<Z@sJ>$V<Chtm=S588M28e;p>gpn]=ak;"]4-c;H8ON5WAj3?t^IEFL<%iV-;#3WQlD)6#rIC!`#!EX>ZhJ9/Hn.'Qkb:1DD;/BA/)CoYi.LJQo?RQpAUJG5.K%j_+V!sq^<5NltZ+H%%W/;!I]!<^:e"r'2ijTT7J4Kh/1'jp2lZ:A6)C.%0e;#4&[n`QBYG5mI"^?d(%QsX3$FY[<j.(g`F,Kq2ip[*spp3L"W`EP'QhNrAUm6!>Z.uC-hFrm+<eO*7j3tKSYr@i72J<9'iU:&2Sj8.-dEI6(qrqr3oXQU.ckYW%('6$pQ)ST_5g^dDQ$AfA8?SK@>C7;!*2?7rBS^n?63,FCZVl2gJ#eK*UBOJfa'=E%!=*PEGIM?r@H81;dh2R,XHQ$"@`7:**+<8oChWY\5S&e4d1<hMZ9W47$ZRb0P<pt3Ed(n<pka)>X_>?h\M%#62VBFi4-IXEa?a:@JA,3i1iZr`:nQ]5DLu)jo%=_n+$k"6R9EW:\PomF=/V+7]Z*10ASncK2D:j\3oN10ON0Y>SKskBpi/.V(E`ZJkV>:KC(UIn;Bh%bh\o"M0SBWkpr3WCV#;8%@I[4tfUbn@$1:/f*Q:cPMQ6`-2!pK\#=it)t=f+"1+kBp5:=.^c``d0^d;_;F8<D`Zr4V([78fhWZP4FXN\CXkW3.Si-27\6*E:TD4X14&Djh&FGR#%P<st-BNL/&WG]'b$bUHZ>5o8[,<fdD:mm\(O1aE7.CEo-7g^YW:N=pSkSK,sq7f=-ogG@#&l<m5mbWBqU3K7W6GdtN)-[L=O$41&iJrA'qJe5:VaY=1eP\#_+Z>:/'?X[ujVetS:j%&lBD,LRA*POtVQMbNPA8=h0+CeJq_h)*55TPpo7Wg%jU-dPV'ipG122%,8Lr`5'<UCUE1X6]<!R-MoBK[9(*euWILcfiCeqQW1^XX]'*g.MBATHE1T3@?-MIR=Uc4i!Fcfg&8JmeYV3ofCG*[5s#Qd>(JiN!-\<WB5erk1a5o1#eKN)#s&V\]P`3S04oeEg&_]tn34fRY"YAoDfUQF\13ZV%G\_?hoeoYFKM$mD.e.A+>:Pk-/;1?GBiG6h,Q8^WoU/eF'j$LiMiPqql-4E5r7<[R>K;WecA1+eoeKO/E9<hu$89sC?bL"fe??=st>&j;<`ShqLuTP.W>0;TKoK!;cCEZYio_ZS6*2Y5#KJ`@>L4$5`H*$hN<k5Y_k#k@'<@FkJ[M,NuLj9N^7.(me*`UWNDb,m=Ga(3)-nbmqr(q@*s?J`J.o_Y3\LMK65q[k[rj/[O:rUB.'E&.:]$Cch*LWT%/O&Fbth+g%\Y[;ASkI,fWp.hLSXsU."WW&`_,%\ac<=*Ej-lRpRrM6ZLLkH]F=^/f?Ph@`9Od'6F_3TRJaGZK+EK&4l9kAFHd1*\0%1^#8AGRpB">6m]rg8YH4K4f-_\6eqKT=g%n*kZo1&LYb*T$P4oM)jDAq6W":9g':M-"3`f'9!g(sQk53=(57#?+bZ_U+OY?2SCB'N,@`h,7;8!JL6G)M+QZr:$qg:8[JYqQ98m1A*-G([Gd;_mOgVEQl>!f.]8HDp!$#F>:0/8[@5<m\tpc:3:B#L])9LI@'4*alEh7J%A+qLk^dn1d=8M`GRqA[h;(A1.)<?\`6)72`f!Z<JVI"LKh2>3K;="0"AiCE=E9H=i[20&qXQ,]Ahfdn;O0_ZKn4$Y$?&G#cM>sSKUXSj/>7?GNng(d!A,B%]X5AGE'/<OrV6*(<,*DO^UYIUSRS,.X3gC$G)uXn'ri.>E=pc51?nfDRVJ/RtIST[28.Gm@5JJY'UlC4F3=C1tRs5#T$%/3VF*X*<6E9&Mk^lZ9&9hE#3V'M,i`s[4QtYF-F5EFs,P+,JISiV-1+#htTUs&Vto627bRO[n=FsUp6VAo6ua,h=1s]9DC=8q_*YN;Aa6jVAO>YCpBc&95^u$]p72-FasF^UtbU7$5bC7/)5@M9uY=H],H)SO)FF,s1Q)f?'"t%pLkDYRX@tdL!L:)iG[bujo#=m7QhtGZD9**lRtS?/Du$-dZ\oLU59cWGA#e2cHNmL:<':M7S.ch<EO8okj)/IR[<n_;-%6ED(.B<R#CQa\TeRpJV2ke%KG(p^^o0'?OqW;2fj+kSOLFK?iMFkJk<Rh)VeZtE>d4TG0cU#<Cs-gb\3*E*l?FG\*A>cd[4aR!LIr@\ag*9^IWA_Fl;EZ<nj9V@"'7?A0qB6:>:jNe%m4s8p+R>5\SGY^VRP^"3pTgCB~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000127 00000 n 
+0000000176 00000 n 
+0000000450 00000 n 
+0000000699 00000 n 
+0000000982 00000 n 
+0000001335 00000 n 
+0000005971 00000 n 
+0000006078 00000 n 
+0000006186 00000 n 
+0000006299 00000 n 
+0000006405 00000 n 
+0000006607 00000 n 
+0000008477 00000 n 
+0000008531 00000 n 
+0000008759 00000 n 
+0000008977 00000 n 
+0000009196 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+12333
+%%EOF

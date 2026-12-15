@@ -61,6 +61,10 @@ In Chrome, open `chrome://extensions`, enable Developer mode, and choose **Load 
 
 See [docs/API.md](docs/API.md) for routes and payloads. Health is available at `GET /api/health`. Reports are user-submitted allegations, not verified claims. The initial implementation has no account identity or moderation workflow; deployers should add both before operating a public reporting service.
 
+## Evidence pack and release
+
+The [Codex project evidence pack](docs/EVIDENCE_PACK.pdf) summarizes the lifecycle, verification, privacy boundaries, and known limits. The [Markdown source](docs/EVIDENCE_PACK.md) is also available. Download the [runnable v1.0.0 release](https://github.com/nightthunder04/Online-Shopping-Review-extension-/releases/tag/v1.0.0) and follow [QUICKSTART.md](QUICKSTART.md) to run the extension and local API.
+
 ## Privacy
 
 See [docs/PRIVACY.md](docs/PRIVACY.md). Site hostname checks are sent to the backend. Safe Browsing checks send `https://<hostname>/` server to Google when configured. No full visited URL is retained. Community reports may contain user-written text and links; users are warned not to submit personal or payment data.
