@@ -1,0 +1,10 @@
+{
+  "name": "smart-shopping-safety-checker",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["extension", "backend"],
+  "scripts": {
+    "build": "npm run build --workspace extension && npm run build --workspace backend",
+    "test": "npm test --workspace backend"
+  }
+}

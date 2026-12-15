@@ -1,0 +1,1 @@
+export type Assessment = { domain: string; score: number|null; level: string; confidence: string; explanation: string[]; sources: string[]; checkedAt: string; demo: boolean; complaints: number; security: string };
