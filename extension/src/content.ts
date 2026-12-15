@@ -12,7 +12,9 @@ if (host && !['localhost', '127.0.0.1'].includes(host)) {
       title.textContent = `Shopping safety: ${String(result.level)}`;
       title.style.cssText = 'display:block;margin-bottom:6px';
       const copy = document.createElement('span');
-      copy.textContent = 'This is an estimate based on available evidence. You can keep browsing and shopping.';
+      copy.textContent = result.evidence
+        ? `${String(result.evidence.summary)} Reports are unverified and do not prove fraud. Open the extension popup for source links. You can keep shopping.`
+        : 'This is an estimate based on available evidence. You can keep browsing and shopping.';
       const dismiss = document.createElement('button');
       dismiss.type = 'button'; dismiss.setAttribute('aria-label', 'Dismiss'); dismiss.textContent = '×';
       dismiss.style.cssText = 'float:right;background:none;border:0;color:white;font-size:20px;cursor:pointer';

@@ -5,6 +5,7 @@ import { z } from 'zod';
 import { normalizeDomain } from './utils/domain.js';
 import { calculateAssessment } from './services/risk.js';
 import { checkSafeBrowsing } from './providers/safeBrowsing.js';
+import { getPublicReviewSnapshot } from './providers/publicReviewSnapshot.js';
 import { pool } from './database/pool.js';
 
 export const app = express();
@@ -22,6 +23,15 @@ async function evaluate(domain) {
   if (pool) { try { const { rows } = await pool.query('SELECT count(*)::int AS n FROM reports WHERE domain = $1', [domain]); complaints = rows[0].n; } catch { /* reports are unavailable; do not invent a count */ } }
   const names = security.status === 'unavailable' ? [] : ['Google Safe Browsing'];
   const assessment = calculateAssessment(domain, { security: security.status === 'unavailable' ? null : security.status, complaints, sourceNames: names });
+  const evidence = getPublicReviewSnapshot(domain);
+  if (evidence) {
+    assessment.evidence = evidence;
+    if (!evidence.stale) {
+      assessment.level = 'Caution';
+      assessment.confidence = 'Low';
+      assessment.explanation = ['A dated snapshot contains unverified negative customer feedback. This is a caution signal, not proof of fraud.'];
+    }
+  }
   if (complaints > 0 && !names.includes('Community-submitted reports')) assessment.sources.push('Community-submitted reports');
   assessment.demo = assessment.sources.length === 0;
   return assessment;

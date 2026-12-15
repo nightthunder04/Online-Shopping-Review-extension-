@@ -8,7 +8,7 @@ Returns API status and whether PostgreSQL and Safe Browsing are configured. It d
 
 ## `GET /api/reputation/:domain`
 
-Checks the domain with configured providers and returns an assessment: `domain`, estimated `score` (or `null`), `level`, `confidence`, explanations, sources actually checked, check time, `demo`, report count, and security result. No match is not proof of safety.
+Checks the domain with configured providers and returns an assessment: `domain`, estimated `score` (or `null`), `level`, `confidence`, explanations, sources actually checked, check time, `demo`, report count, and security result. A dated public feedback snapshot may also appear as `evidence`, with an unverified report count, summary, source links, review date, and stale flag. Current negative feedback can set `level` to `Caution` while keeping `score` null. This is an allegation signal, not proof of fraud. The initial curated snapshot covers `tazzo.in` only and expires for caution scoring after 90 days.
 
 ## `POST /api/reputation/check`
 

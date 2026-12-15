@@ -31,7 +31,7 @@ function App() {
   useEffect(() => { void chrome.tabs.query({ active: true, lastFocusedWindow: true }).then(tabs => {
     try { const h = new URL(tabs[0]?.url || '').hostname; setDomain(h); void refresh(h); } catch { setData(null); }
   }); }, []);
-  const tone = data?.score === null || !data ? 'neutral' : data.score < 25 ? 'good' : data.score < 50 ? 'watch' : data.score < 75 ? 'elevated' : 'high';
+  const tone = !data ? 'neutral' : data.level === 'Caution' ? 'watch' : data.score === null ? 'neutral' : data.score < 25 ? 'good' : data.score < 50 ? 'watch' : data.score < 75 ? 'elevated' : 'high';
   return <main>
     <header><div className="brand"><span className="logo"><ShieldCheck size={22}/></span><div><b>Shopwise</b><small>SHOPPING SAFETY CHECKER</small></div></div><button className="icon" onClick={() => void refresh()} aria-label="Refresh" disabled={busy}><RefreshCw size={17} className={busy?'spin':''}/></button></header>
     <section className="site"><span className="eyebrow">CURRENT WEBSITE</span><strong title={domain}>{domain || 'No website detected'}</strong></section>
@@ -40,7 +40,8 @@ function App() {
         <div className="score-row"><span>Estimated score</span><strong>{data.score === null ? '—' : `${data.score}/100`}</strong></div><div className="meter"><i style={{width:`${data.score ?? 0}%`}}/></div>
       </section>
       <section className="facts"><div><span>Evidence confidence</span><b>{data.confidence}</b></div><div><span>Security status</span><b>{data.security}</b></div><div><span>Community reports</span><b>{data.complaints} submitted</b></div><div><span>Last checked</span><b>{new Date(data.checkedAt).toLocaleString()}</b></div></section>
-      <section className="note"><Info size={17}/><p>{data.demo ? 'Demo mode: no external reputation providers are configured, so this result does not verify the site.' : data.explanation.join(' ')}</p></section>
+      {data.evidence && <section className={`evidence ${data.evidence.stale ? 'stale' : ''}`}><div className="evidence-heading"><ShieldAlert size={17}/><b>{data.evidence.stale ? 'Older negative feedback snapshot' : `${data.evidence.reportCount} negative reports found`}</b></div><p>{data.evidence.summary}</p><div className="evidence-links">{data.evidence.sources.map(source=><a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.name}<ExternalLink size={12}/></a>)}</div><small>Reviewed {new Date(`${data.evidence.checkedOn}T00:00:00`).toLocaleDateString()} · unverified reports</small></section>}
+      <section className="note"><Info size={17}/><p>{data.demo ? (data.evidence ? 'Live reputation checks are not configured. This dated review snapshot is an allegation signal only; a numeric score is unavailable.' : 'Demo mode: no reputation providers are configured, so this result does not verify the site.') : data.explanation.join(' ')}</p></section>
       {data.sources.length > 0 && <section className="sources"><b>Sources checked</b>{data.sources.map(s=><span key={s}><ExternalLink size={13}/>{s}</span>)}</section>}
     </> : <section className="empty"><CircleHelp size={26}/><p>Open a shopping website to see its assessment.</p></section>}
     <button className="report-toggle" onClick={() => setReporting(!reporting)}><CircleHelp size={14}/>{reporting ? 'Close report form' : 'Report a problem'}</button>

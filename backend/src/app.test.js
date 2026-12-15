@@ -19,6 +19,13 @@ test('API health and reputation endpoints respond safely', async t => {
   assert.equal(assessment.score, null);
   assert.equal(assessment.level, 'Insufficient Information');
   assert.equal(assessment.demo, true);
+  const tazzoResponse = await fetch(`${base}/api/reputation/tazzo.in`);
+  const tazzo = await tazzoResponse.json();
+  assert.equal(tazzo.level, 'Caution');
+  assert.equal(tazzo.score, null);
+  assert.equal(tazzo.evidence.reportCount, 3);
+  assert.equal(tazzo.evidence.stale, false);
+  assert.equal(tazzo.evidence.sources.every(source => source.verified === false), true);
   const reportResponse = await fetch(`${base}/api/reports`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ domain: 'shop.example', category: 'refund' }) });
   assert.equal(reportResponse.status, 503);
 });

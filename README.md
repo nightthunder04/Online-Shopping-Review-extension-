@@ -2,13 +2,14 @@
 
 A privacy conscious Chrome extension and optional local API that show evidence aware shopping site risk estimates. The extension never blocks navigation or checkout. It sends only the current hostname to the configured API; it does not read page text, forms, payment details, URL paths, or query strings.
 
-> **Status:** A working local prototype. With no configured reputation provider it runs in demo mode and reports insufficient information. Community reports require PostgreSQL. No result is proof that a business is fraudulent or safe.
+> **Status:** A working local prototype. Without live reputation credentials, it reports insufficient information except where a dated, source-linked feedback snapshot exists. Community reports require PostgreSQL. No result is proof that a business is fraudulent or safe.
 
 ## Features
 
 - Manifest V3 extension popup with score, confidence, timestamp, and source disclosure.
 - Optional, backend only Google Safe Browsing lookup. API credentials never enter extension code.
 - Non-blocking caution notice on assessed sites, dismissible per domain.
+- Dated, source-linked customer feedback snapshots can raise a caution alert without inventing a numerical score.
 - Optional community reports, explicitly marked unverified.
 - Transparent scoring with a distinct insufficient information state.
 - PostgreSQL schema, parameterized queries, input validation, rate limiting, and CORS allowlist.
@@ -16,6 +17,8 @@ A privacy conscious Chrome extension and optional local API that show evidence a
 ## Architecture
 
 `extension/` contains the React, TypeScript, Vite, Tailwind, and Chrome extension source. The content script asks the service worker to check only the page hostname. The backend in `backend/` queries Google Safe Browsing when configured and reads community reports from PostgreSQL when available. If a source is missing or unavailable, it is not described as checked.
+
+The backend currently includes one manually reviewed, public feedback snapshot for `tazzo.in`, dated 2026-12-15. It summarizes two one-star Trustpilot reviews and one unverified consumer-forum complaint. This small, unverified sample triggers a caution notice while leaving the numeric score unavailable. The snapshot expires from caution scoring after 90 days; other domains still show insufficient information unless a configured source or community reports provide evidence.
 
 Repository development and privacy conventions are documented in [AGENTS.md](AGENTS.md).
 
@@ -70,10 +73,6 @@ npm run build
 ```
 
 Backend unit tests cover domain validation and key scoring behavior. The Chrome extension build checks TypeScript and bundles the extension. API integration tests require PostgreSQL and are not included yet.
-
-## Screenshots
-
-Screenshots can be added here after capturing the extension popup and caution notice in Chrome.
 
 ## License
 
