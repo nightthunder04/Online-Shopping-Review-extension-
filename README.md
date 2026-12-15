@@ -17,6 +17,8 @@ A privacy conscious Chrome extension and optional local API that show evidence a
 
 `extension/` contains the React, TypeScript, Vite, Tailwind, and Chrome extension source. The content script asks the service worker to check only the page hostname. The backend in `backend/` queries Google Safe Browsing when configured and reads community reports from PostgreSQL when available. If a source is missing or unavailable, it is not described as checked.
 
+Repository development and privacy conventions are documented in [AGENTS.md](AGENTS.md).
+
 ## Requirements
 
 - Node.js 20 or newer and npm
